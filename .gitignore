@@ -1,0 +1,21 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments & secrets
+.venv/
+.env
+
+# Local tools & caches
+.claude/
+.deepeval/
+.superpowers/
+.DS_Store
+
+# Runtime artifacts
+graph_communities.png
+extraction_stats.png
